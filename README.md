@@ -89,4 +89,8 @@ Dwie realne luki znalezione w trakcie budowy, obie zostały jako testy regresji:
 
 ## Licencja
 
-MIT
+[PolyForm Noncommercial 1.0.0](LICENSE): bezpłatnie do użytku niekomercyjnego (nauka, badania, edukacja, organizacje pożytku publicznego, użytek osobisty). Użycie komercyjne, w tym w produktach i usługach firm, wymaga osobnej, pisemnej licencji: **info@archaios.ai**.
+
+Wersje opublikowane przed 16 grudnia 2026 r. były udostępnione na licencji MIT.
+
+**English:** Free for noncommercial use under PolyForm Noncommercial 1.0.0. Commercial use requires a separate licence: info@archaios.ai.
